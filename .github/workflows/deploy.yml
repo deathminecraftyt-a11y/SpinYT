@@ -26,10 +26,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Préparer l'artefact du site (racine statique)
         uses: actions/upload-pages-artifact@v3
