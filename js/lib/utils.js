@@ -1,6 +1,6 @@
 // SpinYT — utilitaires génériques (DOM, aléatoire, format, fichiers, toast).
 
-export const PALETTE = ['#22e0ff','#ff3ea5','#ffcf3f','#8dff5a','#9a6bff','#ff8a3d','#ff5470','#4dd0e1','#c792ea','#7cffcb'];
+export const PALETTE = ['#C6452C','#3E5468','#5C7A4C','#B07A1E','#6B4A6E','#2F6E75','#8A5A2B','#4A5A8A','#8A6A9E','#6E6C62'];
 
 export function $(sel, root = document) { return root.querySelector(sel); }
 export function $$(sel, root = document) { return Array.from(root.querySelectorAll(sel)); }

@@ -21,14 +21,14 @@ function ensureWheel() {
   let w = getCurrentWheel();
   if (w) return w;
   const segs = [
-    { label: 'Feu', color: '#ff7a3d' },
-    { label: 'Glace', color: '#7fdcff' },
-    { label: 'Foudre', color: '#ffd93d' },
-    { label: 'Terre', color: '#c08a5a' },
-    { label: 'Vent', color: '#9dffcf' },
-    { label: 'Eau', color: '#4da6ff' },
-    { label: 'Lumière', color: '#fff3b0' },
-    { label: 'Ténèbres', color: '#8b5cf6' }
+    { label: 'Feu', color: '#C6452C' },
+    { label: 'Glace', color: '#4E7C97' },
+    { label: 'Foudre', color: '#B08A1E' },
+    { label: 'Terre', color: '#8A6A45' },
+    { label: 'Vent', color: '#6E9C86' },
+    { label: 'Eau', color: '#3E6E9C' },
+    { label: 'Lumière', color: '#C2A85A' },
+    { label: 'Ténèbres', color: '#5A53A0' }
   ].map((s, i) => ({ id: uid('seg'), label: s.label, color: s.color, weight: 1, locked: false }));
   const wheel = { id: uid('wheel'), name: 'Roue des éléments', segments: segs, mode: 'classique', createdAt: Date.now() };
   addWheel(wheel);
@@ -159,7 +159,7 @@ export default async function render(root) {
       const path = svg('path', {
         d: `M ${cx} ${cy} L ${x0.toFixed(2)} ${y0.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z`,
         fill: s.color || PALETTE[i % PALETTE.length],
-        stroke: 'rgba(7,11,22,.65)', 'stroke-width': '1.5',
+        stroke: '#FAF9F5', 'stroke-width': '2',
         class: s.id === selectedId ? 'seg-path selected' : 'seg-path'
       });
       path.addEventListener('click', () => { selectedId = s.id; drawWheel(); });
@@ -173,8 +173,8 @@ export default async function render(root) {
         const rot = a + ang / 2 + 90;
         const flip = rot > 90 && rot < 270 ? 180 : 0;
         const t = svg('text', {
-          x: tx.toFixed(2), y: ty.toFixed(2), fill: '#050a14', 'font-size': '13',
-          'font-family': 'Sora, sans-serif', 'font-weight': '700', 'text-anchor': 'end',
+          x: tx.toFixed(2), y: ty.toFixed(2), fill: '#FAF9F5', 'font-size': '13',
+          'font-family': 'Instrument Sans, sans-serif', 'font-weight': '600', 'text-anchor': 'end',
           transform: `rotate(${rot.toFixed(2)} ${tx.toFixed(2)} ${ty.toFixed(2)})`
         });
         t.textContent = label;
@@ -183,8 +183,8 @@ export default async function render(root) {
       a += ang;
     });
     // contour + moyeu
-    gSeg.appendChild(svg('circle', { cx, cy, r, fill: 'none', stroke: 'rgba(126,166,255,.5)', 'stroke-width': '3' }));
-    gSeg.appendChild(svg('circle', { cx, cy, r: inner, fill: '#0a0f1e', stroke: '#22e0ff', 'stroke-width': '2' }));
+    gSeg.appendChild(svg('circle', { cx, cy, r, fill: 'none', stroke: 'rgba(26,26,22,.28)', 'stroke-width': '3' }));
+    gSeg.appendChild(svg('circle', { cx, cy, r: inner, fill: '#1A1A16', stroke: '#FAF9F5', 'stroke-width': '2' }));
     gSeg.setAttribute('transform', `rotate(${rotation} ${cx} ${cy})`);
   }
 

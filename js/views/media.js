@@ -157,7 +157,7 @@ export default async function render(root) {
     const isFav = favorites().has(item.id);
     const preview = item.category === 'image' && item.url
       ? el('img', { src: item.url, loading: 'lazy', alt: item.title, referrerpolicy: 'no-referrer',
-          style: { width: '100%', height: '130px', objectFit: 'cover', borderRadius: '12px', border: '1px solid var(--line)', background: '#0b1120' } })
+          style: { width: '100%', height: '130px', objectFit: 'cover', borderRadius: '12px', border: '1px solid var(--line)', background: 'var(--surface-2)' } })
       : el('div', { class: 'center', style: { height: '56px', display: 'flex', alignItems: 'center', justifyContent: 'center' } },
           [el('span', { class: 'tag', text: CAT_LABEL[item.category] || 'Audio' })]);
 
@@ -335,7 +335,7 @@ export default async function render(root) {
 
   const mini = el('div', { class: 'panel', style: {
     position: 'sticky', bottom: '0', zIndex: '30', marginTop: '18px',
-    background: 'linear-gradient(180deg, rgba(17,25,44,.92), rgba(11,17,32,.96))', backdropFilter: 'blur(10px)'
+    background: 'var(--surface)'
   } }, [
     el('div', { class: 'spread' }, [
       el('div', { style: { minWidth: '0' } }, [miniTitle, miniArtist]),

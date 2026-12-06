@@ -264,7 +264,7 @@ function displayInFrame(url, container) {
     referrerpolicy: 'no-referrer',
     style: {
       width: '100%', height: '420px', border: '1px solid var(--line)',
-      borderRadius: 'var(--r-md)', background: '#0b1224'
+      borderRadius: 'var(--r-md)', background: 'var(--surface-2)'
     }
   }));
   container.appendChild(el('div', { class: 'panel', style: { marginTop: '12px' } }, [

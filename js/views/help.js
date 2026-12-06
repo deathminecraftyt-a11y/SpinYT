@@ -82,7 +82,7 @@ function callout(label, text, bg, border, color) {
 function numberedRows(items) {
   return el("div", { style: { marginTop: "10px", display: "grid", gap: "8px" } },
     items.map((s, i) => el("div", { class: "row tight", style: { alignItems: "flex-start" } }, [
-      el("span", { class: "badge", style: { background: "rgba(34,224,255,.14)", color: "var(--neon-cyan)", minWidth: "22px", textAlign: "center" }, text: String(i + 1) }),
+      el("span", { class: "badge", style: { background: "var(--surface-2)", color: "var(--accent)", minWidth: "22px", textAlign: "center" }, text: String(i + 1) }),
       el("span", { class: "small", style: { flex: "1" }, text: s })
     ])));
 }
@@ -90,7 +90,7 @@ function numberedRows(items) {
 function blockNode(b) {
   switch (b.type) {
     case "h":
-      return el("div", { class: "small", style: { color: "var(--neon-cyan)", fontWeight: "700", marginTop: "14px", marginBottom: "4px", fontFamily: "var(--font-display)" }, text: b.text });
+      return el("div", { class: "small", style: { color: "var(--accent)", fontWeight: "700", marginTop: "14px", marginBottom: "4px", fontFamily: "var(--font-display)" }, text: b.text });
     case "p":
       return el("p", { class: "muted small", style: { margin: "6px 0" }, text: b.text });
     case "list":
@@ -99,9 +99,9 @@ function blockNode(b) {
     case "steps":
       return numberedRows(b.items || []);
     case "tip":
-      return callout("ASTUCE", b.text, "rgba(141,255,90,.10)", "rgba(141,255,90,.30)", "var(--neon-lime)");
+      return callout("ASTUCE", b.text, "rgba(92,122,76,.10)", "rgba(92,122,76,.30)", "var(--neon-lime)");
     case "warn":
-      return callout("ATTENTION", b.text, "rgba(255,207,63,.10)", "rgba(255,207,63,.28)", "var(--neon-gold)");
+      return callout("ATTENTION", b.text, "rgba(169,120,28,.10)", "rgba(169,120,28,.30)", "var(--neon-gold)");
     default:
       return el("p", { class: "muted small", text: b.text || "" });
   }
@@ -166,7 +166,7 @@ function faqNode(item) {
   const search = (item.q + " " + item.a).toLowerCase();
   return el("details", { class: "panel searchable", dataset: { search } }, [
     el("summary", { class: "row tight", style: { cursor: "pointer", alignItems: "center" } }, [
-      el("span", { class: "mono", style: { color: "var(--neon-magenta)" }, text: "?" }),
+      el("span", { class: "mono", style: { color: "var(--accent)" }, text: "?" }),
       el("span", { class: "small", style: { fontWeight: "600" }, text: item.q })
     ]),
     el("p", { class: "muted small", style: { margin: "10px 0 0" }, text: item.a })

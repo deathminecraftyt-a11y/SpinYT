@@ -22,10 +22,10 @@ export default async function render(root) {
   ]);
 
   const stats = el('div', { class: 'grid cols-4 reveal' }, [
-    statCard(getState().stats.spins, 'Tirages effectués', '--neon-cyan'),
-    statCard(getState().characters.length, 'Personnages créés', '--neon-magenta'),
-    statCard(getState().wheels.length, 'Roues enregistrées', '--neon-gold'),
-    statCard(MEDIA.length, 'Pistes & médias', '--neon-lime')
+    statCard(getState().stats.spins, 'Tirages effectués'),
+    statCard(getState().characters.length, 'Personnages créés'),
+    statCard(getState().wheels.length, 'Roues enregistrées'),
+    statCard(MEDIA.length, 'Pistes & médias')
   ]);
 
   const actions = el('div', { class: 'grid cols-3 reveal' }, [
@@ -63,9 +63,9 @@ export default async function render(root) {
 
   root.append(head, stats, actions, recent, universe);
 
-  function statCard(n, label, color) {
+  function statCard(n, label) {
     return el('div', { class: 'panel stat-card' }, [
-      el('div', { class: 'stat' }, [el('span', { class: 'n', style: { color: `var(${color})` }, text: fmtNum(n) }), el('span', { class: 'l', text: label })])
+      el('div', { class: 'stat' }, [el('span', { class: 'n', text: fmtNum(n) }), el('span', { class: 'l', text: label })])
     ]);
   }
   function actionCard(title, desc, icon, onclick) {

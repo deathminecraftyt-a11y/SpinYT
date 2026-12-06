@@ -1,5 +1,5 @@
 // SpinYT — Service Worker (cache applicatif + hors-ligne).
-const CACHE = 'spinytt-v2';
+const CACHE = 'spinytt-v3';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
   './js/main.js', './js/store.js',

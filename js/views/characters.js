@@ -22,13 +22,13 @@ const HIGH_RARITIES = ['legendaire', 'mythique', 'divin'];
 function statBar(pct, color) {
   const w = Math.max(0, Math.min(100, pct));
   return el('div', { class: 'bar', style: { marginTop: '6px' } }, [
-    el('i', { style: { width: w + '%', background: color || 'var(--neon-cyan)' } })
+    el('i', { style: { width: w + '%', background: color || 'var(--accent)' } })
   ]);
 }
 
 // Étiquette d'une capacité, colorée selon son type.
 function abilityTag(ability) {
-  const colors = { active: 'var(--neon-cyan)', passive: 'var(--neon-lime)', ultimate: 'var(--neon-magenta)' };
+  const colors = { active: 'var(--accent)', passive: 'var(--neon-lime)', ultimate: 'var(--neon-violet)' };
   const labels = { active: 'Active', passive: 'Passive', ultimate: 'Ultime' };
   return el('span', {
     class: 'tag',
@@ -547,7 +547,7 @@ export default async function render(root) {
       ]),
       el('div', { class: 'spread', style: { marginTop: '10px' } }, [
         el('span', { class: 'muted small', text: 'Score' }),
-        el('span', { class: 'mono', style: { fontSize: '18px', color: won ? 'var(--neon-gold)' : 'var(--text)' }, text: fmtNum(score) })
+        el('span', { class: 'mono', style: { fontSize: '18px', color: won ? 'var(--accent)' : 'var(--text)' }, text: fmtNum(score) })
       ])
     ]);
   }

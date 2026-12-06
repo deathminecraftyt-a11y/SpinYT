@@ -119,17 +119,14 @@ export function battle(a, b) {
 }
 
 // Avatar léger en SVG data-URI (aucune image externe requise).
+// Style « Papier & Encre » : cadre papier, teinte d'élément discrète, encre.
 export function avatarDataURI(c) {
-  const col = c.elementColor || '#22e0ff';
+  const col = c.elementColor || '#C6452C';
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
-    <defs><radialGradient id="g" cx="50%" cy="35%" r="75%">
-      <stop offset="0" stop-color="${col}" stop-opacity=".95"/>
-      <stop offset="1" stop-color="#0a1020"/>
-    </radialGradient></defs>
-    <rect width="120" height="120" rx="24" fill="#0b1224"/>
-    <rect width="120" height="120" rx="24" fill="url(#g)"/>
-    <text x="60" y="74" font-size="56" text-anchor="middle">${c.raceEmoji || '🧑'}</text>
-    <text x="96" y="34" font-size="26" text-anchor="middle">${c.elementEmoji || ''}</text>
+    <rect width="120" height="120" rx="24" fill="#F3F1EB"/>
+    <circle cx="60" cy="50" r="36" fill="${col}" fill-opacity=".16"/>
+    <text x="60" y="76" font-size="56" text-anchor="middle">${c.raceEmoji || '🧑'}</text>
+    <text x="97" y="34" font-size="26" text-anchor="middle">${c.elementEmoji || ''}</text>
   </svg>`;
   return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
 }
@@ -140,6 +137,6 @@ export function rarityClass(id) {
 }
 export function rarityColor(id) {
   const r = RARITIES.find(x => x.id === id);
-  return r ? r.color : '#b9c6e4';
+  return r ? r.color : '#3C3B34';
 }
 export { RARITIES, RACES, ELEMENTS, POWERS, ABILITIES, PERSONALITIES, TITLES, WEAPON_TYPES, WEAPON_TRAITS, FAMILIARS, STAT_KEYS };

@@ -7,7 +7,7 @@ const defaults = () => ({
   settings: {
     sound: true,
     volume: 0.7,
-    accent: 'cyan',
+    accent: 'brique',
     reduceMotion: false,
     uiScale: 1,
     creatorName: '',

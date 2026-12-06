@@ -2,31 +2,31 @@
 // Toutes les données sont locales (aucune IA, aucun réseau requis).
 
 export const RARITIES = [
-  { id: 'commune',     name: 'Commune',     weight: 4200, points: 10,  statRange: [28, 52],  color: '#b9c6e4', cls: 'r-commune' },
-  { id: 'rare',        name: 'Rare',        weight: 2600, points: 25,  statRange: [42, 66],  color: '#22e0ff', cls: 'r-rare' },
-  { id: 'epique',      name: 'Épique',      weight: 1600, points: 50,  statRange: [56, 78],  color: '#9a6bff', cls: 'r-epique' },
-  { id: 'legendaire',  name: 'Légendaire',  weight: 950,  points: 100, statRange: [68, 88],  color: '#ffcf3f', cls: 'r-legendaire' },
-  { id: 'mythique',    name: 'Mythique',    weight: 500,  points: 200, statRange: [80, 95],  color: '#ff3ea5', cls: 'r-mythique' },
-  { id: 'divin',       name: 'Divin',       weight: 150,  points: 500, statRange: [90, 100], color: '#ffffff', cls: 'r-divin' }
+  { id: 'commune',     name: 'Commune',     weight: 4200, points: 10,  statRange: [28, 52],  color: '#3C3B34', cls: 'r-commune' },
+  { id: 'rare',        name: 'Rare',        weight: 2600, points: 25,  statRange: [42, 66],  color: '#C6452C', cls: 'r-rare' },
+  { id: 'epique',      name: 'Épique',      weight: 1600, points: 50,  statRange: [56, 78],  color: '#5A53A0', cls: 'r-epique' },
+  { id: 'legendaire',  name: 'Légendaire',  weight: 950,  points: 100, statRange: [68, 88],  color: '#A9781C', cls: 'r-legendaire' },
+  { id: 'mythique',    name: 'Mythique',    weight: 500,  points: 200, statRange: [80, 95],  color: '#B23A2E', cls: 'r-mythique' },
+  { id: 'divin',       name: 'Divin',       weight: 150,  points: 500, statRange: [90, 100], color: '#1A1A16', cls: 'r-divin' }
 ];
 
 export const ELEMENTS = [
-  { id: 'feu',       name: 'Feu',       emoji: '🔥', color: '#ff7a3d', desc: 'Brûle et régénère sa propre énergie.' },
-  { id: 'glace',     name: 'Glace',     emoji: '❄️', color: '#7fdcff', desc: 'Gèle le temps de réaction des adversaires.' },
-  { id: 'foudre',    name: 'Foudre',    emoji: '⚡', color: '#ffd93d', desc: 'Vitesse pure et frappes instantanées.' },
-  { id: 'terre',     name: 'Terre',     emoji: '🪨', color: '#c08a5a', desc: 'Défense et endurance inébranlables.' },
-  { id: 'vent',      name: 'Vent',      emoji: '🌪️', color: '#9dffcf', desc: 'Mobilité aérienne et esquive totale.' },
-  { id: 'eau',       name: 'Eau',       emoji: '🌊', color: '#4da6ff', desc: 'Adaptation et soins progressifs.' },
-  { id: 'lumiere',   name: 'Lumière',   emoji: '✨', color: '#fff3b0', desc: 'Purifie et soigne les alliés.' },
-  { id: 'tenebres',  name: 'Ténèbres',  emoji: '🌑', color: '#8b5cf6', desc: 'Absorbe la force de ses ennemis.' },
-  { id: 'poison',    name: 'Poison',    emoji: '☠️', color: '#8dff5a', desc: 'Affaiblit lentement mais sûrement.' },
-  { id: 'metal',     name: 'Métal',     emoji: '⚙️', color: '#b8c4d8', desc: 'Armure vivante et armes forgées.' },
-  { id: 'esprit',    name: 'Esprit',    emoji: '🔮', color: '#c792ea', desc: 'Lecture mentale et illusions.' },
-  { id: 'chaos',     name: 'Chaos',     emoji: '🌀', color: '#ff3ea5', desc: 'Effets imprévisibles et dévastateurs.' },
-  { id: 'temps',     name: 'Temps',     emoji: '⏳', color: '#64d8cb', desc: 'Ralentit, accélère ou rembobine.' },
-  { id: 'gravite',   name: 'Gravité',   emoji: '🕳️', color: '#a78bfa', desc: 'Écrase et attire tout à soi.' },
-  { id: 'son',       name: 'Son',       emoji: '🔊', color: '#22e0ff', desc: 'Ondes destructrices et contrôle.' },
-  { id: 'nature',    name: 'Nature',    emoji: '🌱', color: '#7cffcb', desc: 'Contrôle la flore et le vivant.' }
+  { id: 'feu',       name: 'Feu',       emoji: '🔥', color: '#C6452C', desc: 'Brûle et régénère sa propre énergie.' },
+  { id: 'glace',     name: 'Glace',     emoji: '❄️', color: '#4E7C97', desc: 'Gèle le temps de réaction des adversaires.' },
+  { id: 'foudre',    name: 'Foudre',    emoji: '⚡', color: '#B08A1E', desc: 'Vitesse pure et frappes instantanées.' },
+  { id: 'terre',     name: 'Terre',     emoji: '🪨', color: '#8A6A45', desc: 'Défense et endurance inébranlables.' },
+  { id: 'vent',      name: 'Vent',      emoji: '🌪️', color: '#6E9C86', desc: 'Mobilité aérienne et esquive totale.' },
+  { id: 'eau',       name: 'Eau',       emoji: '🌊', color: '#3E6E9C', desc: 'Adaptation et soins progressifs.' },
+  { id: 'lumiere',   name: 'Lumière',   emoji: '✨', color: '#C2A85A', desc: 'Purifie et soigne les alliés.' },
+  { id: 'tenebres',  name: 'Ténèbres',  emoji: '🌑', color: '#5A53A0', desc: 'Absorbe la force de ses ennemis.' },
+  { id: 'poison',    name: 'Poison',    emoji: '☠️', color: '#5C7A4C', desc: 'Affaiblit lentement mais sûrement.' },
+  { id: 'metal',     name: 'Métal',     emoji: '⚙️', color: '#7E8794', desc: 'Armure vivante et armes forgées.' },
+  { id: 'esprit',    name: 'Esprit',    emoji: '🔮', color: '#8A6BA0', desc: 'Lecture mentale et illusions.' },
+  { id: 'chaos',     name: 'Chaos',     emoji: '🌀', color: '#B23A2E', desc: 'Effets imprévisibles et dévastateurs.' },
+  { id: 'temps',     name: 'Temps',     emoji: '⏳', color: '#4E8A82', desc: 'Ralentit, accélère ou rembobine.' },
+  { id: 'gravite',   name: 'Gravité',   emoji: '🕳️', color: '#6B5AA0', desc: 'Écrase et attire tout à soi.' },
+  { id: 'son',       name: 'Son',       emoji: '🔊', color: '#3E7C8A', desc: 'Ondes destructrices et contrôle.' },
+  { id: 'nature',    name: 'Nature',    emoji: '🌱', color: '#5C8A5A', desc: 'Contrôle la flore et le vivant.' }
 ];
 
 export const RACES = [

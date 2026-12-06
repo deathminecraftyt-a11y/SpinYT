@@ -88,7 +88,7 @@ export default async function render(root) {
   ]);
 
   const about = el('div', { class: 'panel reveal center' }, [
-    el('div', { class: 'brand-mark', style: { display: 'inline-block' }, html: '<svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="21" fill="none" stroke="var(--neon-cyan)" stroke-width="3"/><path d="M24 3 A21 21 0 0 1 45 24 L24 24 Z" fill="var(--neon-cyan)"/><path d="M45 24 A21 21 0 0 1 24 45 L24 24 Z" fill="var(--neon-magenta)"/></svg>' }),
+    el('div', { class: 'brand-mark', style: { display: 'inline-block' }, html: '<svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="20" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M24 4 A20 20 0 0 1 44 24 L24 24 Z" fill="var(--accent)"/><circle cx="24" cy="24" r="4.5" fill="var(--surface)" stroke="var(--ink)" stroke-width="2.5"/></svg>' }),
     el('h3', { style: { marginTop: '10px' }, text: 'SpinYT v1.0' }),
     el('p', { class: 'muted small', text: 'Application 100 % gratuite et hors-ligne. Roue de la fortune programmable, générateur de personnages, bibliothèque média et studio créateur.' }),
     el('p', { class: 'small muted', html: 'Raccourcis : <span class="kbd">Alt</span>+<span class="kbd">1..7</span> changer d\'onglet, <span class="kbd">Espace</span> lancer la roue.' })
